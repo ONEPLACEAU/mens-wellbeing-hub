@@ -1,7 +1,1157 @@
-<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OnePlace AU | Men's wellbeing</title><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,sans-serif;background:#f7f7f2;color:#172d3c}a{color:#12665e}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c27b32;outline-offset:3px}.wrap{max-width:1100px;margin:auto;padding:0 24px}header{background:#fff;border-bottom:1px solid #dce4e0;padding:18px 0}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{font-size:26px;font-weight:800;text-decoration:none;color:#172d3c;letter-spacing:-1px}.brand span{color:#16776c}nav{display:flex;flex-wrap:wrap;gap:15px}nav a{text-decoration:none;font-size:14px;font-weight:650}.urgent{background:#f5e3d5;padding:10px 0;font-size:14px}.urgent a{color:#713d20;font-weight:700}.hero{background:#172d3c;color:white;padding:65px 0}.hero h1{font-size:clamp(40px,7vw,76px);line-height:1.05;letter-spacing:-2px;max-width:780px;margin:15px 0}.hero p{max-width:650px;color:#d9e6e7;font-size:19px}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero .eyebrow{color:#a6d7ca}.button{display:inline-block;background:#16776c;color:white;padding:12px 19px;border-radius:8px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font:inherit}.hero .button{background:#b9e3d5;color:#172d3c}section{padding:42px 0;border-bottom:1px solid #dce4e0;scroll-margin-top:15px}h2{font-size:32px;line-height:1.2;margin:0 0 12px;letter-spacing:-.7px}h3{margin:0 0 8px;font-size:19px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:15px}.tile{background:white;border:1px solid #dce4e0;border-radius:14px;padding:20px}.tile p{margin:8px 0 12px}.muted{color:#52636b}.filters{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.filters label{flex:1;min-width:180px;font-weight:650}input,select{display:block;width:100%;font:inherit;padding:10px;border:1px solid #83978f;border-radius:8px;background:white;color:#172d3c}.note{background:#e5efea;padding:16px;border-radius:10px;margin:18px 0}.tag{font-size:12px;color:#52636b;text-transform:uppercase;letter-spacing:1px}footer{background:#172d3c;color:#e0e9e9;padding:30px 0}footer a{color:#b9e3d5} [hidden]{display:none!important} @media(max-width:600px){.wrap{padding:0 16px}.hero{padding:40px 0}section{padding:30px 0}nav{gap:10px}}
-</style></head><body><header><div class="wrap"><a class="brand" href="#home">OnePlace<span> AU</span></a><nav aria-label="Main navigation"><a href="#support">Find support</a><a href="#professionals">Professionals</a><a href="#resources">Resources</a><a href="#community">Community</a><a href="#about">About</a><a href="#involved">Get involved</a></nav></div></header><div class="urgent"><div class="wrap">Immediate danger? <a href="tel:000">Call 000</a> · Need to talk? <a href="tel:131114">Lifeline 13 11 14</a> · <a href="#urgent">More urgent support</a></div></div><main id="home"><div class="hero"><div class="wrap"><div class="eyebrow">Free access · Australia · No account needed</div><h1>The right support.<br>All in one place.</h1><p>A starting point for men navigating mental health, wellbeing and life's challenges. You don't need to have everything figured out to find support.</p><a class="button" href="#support">Find your starting point</a></div></div><div class="wrap"><p class="note"><strong>Development preview:</strong> This website is being built. Listings and information require review before formal launch. It is not a clinical service.</p><section id="support"><h2>What's going on?</h2><p class="muted">Choose a topic to explore relevant external resources. These are starting points, not diagnoses.</p><div class="grid" id="topics"></div></section><section id="professionals"><h2>Find a professional</h2><p>Explore established external directories. Individual OnePlace clinician profiles will be added only after verification and consent.</p><div class="filters"><label>Profession<select id="profession"><option value="all">All professions</option><option value="gp">GP / general healthcare</option><option value="psych">Psychologist</option><option value="psychiatry">Psychiatrist</option><option value="counselling">Counsellor</option></select></label></div><div class="grid" id="directory"></div><p class="muted">Use each external directory to check location, fees, availability and referral requirements. OnePlace does not book appointments.</p></section><section id="resources"><h2>Resource library</h2><p>Explore information from established Australian organisations.</p><div class="filters"><label>Search resources<input id="search" type="search" placeholder="e.g. sleep, anxiety, money"></label><label>Topic<select id="category"><option value="all">All topics</option></select></label></div><p id="count" aria-live="polite"></p><div class="grid" id="library"></div></section><section id="community"><h2>Connection matters</h2><div class="grid"><article class="tile"><h3>Mr Perfect</h3><p>Explore men's community gatherings.</p><a href="https://mrperfect.org.au/">Visit Mr Perfect</a></article><article class="tile"><h3>Australian Men's Shed Association</h3><p>Find out about local sheds and social connection.</p><a href="https://mensshed.org/">Explore Men's Sheds</a></article><article class="tile"><h3>Men's Talk WA</h3><p>Explore men's wellbeing and community initiatives.</p><a href="https://www.mtalk.com.au/">Visit Men's Talk</a></article></div></section><section id="urgent"><h2>Need support now?</h2><div class="grid"><article class="tile"><h3>Emergency services</h3><p>Immediate danger or medical emergency.</p><a href="tel:000">000</a></article><article class="tile"><h3>Lifeline</h3><p>Crisis support.</p><a href="tel:131114">13 11 14</a> · <a href="https://www.lifeline.org.au/">Website</a></article><article class="tile"><h3>MensLine Australia</h3><p>Men's counselling and support.</p><a href="tel:1300789978">1300 789 978</a> · <a href="https://mensline.org.au/">Website</a></article><article class="tile"><h3>Suicide Call Back Service</h3><p>Suicide-related counselling and support.</p><a href="tel:1300659467">1300 659 467</a> · <a href="https://www.suicidecallbackservice.org.au/">Website</a></article></div></section><section id="about"><h2>About OnePlace AU</h2><p>OnePlace is a proposed free resource designed to make it easier for men to navigate wellbeing information and find appropriate support. Its initial focus is adult men, particularly those aged 30 and over, without excluding others.</p><p>Our proposed principles are accessibility, trust, compassion and independence. We aim to complement existing services, not replace them.</p></section><section id="involved"><h2>Get involved</h2><p>We aim to work with qualified professionals, community organisations and people with lived experience to develop a useful, trustworthy resource.</p><p class="note">Professional submissions and project contact details are not yet open. Please do not send personal health information to the project repository.</p></section></div></main><footer><div class="wrap"><strong>OnePlace AU · Development preview</strong><p>General information and external links only. Not medical advice or an emergency service. No accounts, forms, analytics or health records are collected by this prototype. Hosting and external sites may process technical data under their own policies.</p><a href="#home">Back to top</a></div></footer><script>
-const resources=[['Mental health','Beyond Blue','Anxiety, depression, stress and wellbeing','https://www.beyondblue.org.au/'],['Mental health','MensLine Australia','Men, relationships, anger and emotional wellbeing','https://mensline.org.au/'],['Mental health','Black Dog Institute','Mental health information and research','https://www.blackdoginstitute.org.au/'],['Physical health','Healthdirect','Health symptoms, sleep, fatigue and healthcare navigation','https://www.healthdirect.gov.au/'],['Physical health','Healthy Male','Men’s physical and sexual health','https://healthymale.org.au/'],['Relationships','Relationships Australia','Family, separation and relationship support','https://relationships.org.au/'],['Money & work','National Debt Helpline','Financial hardship, debt and free financial counselling','https://ndh.org.au/'],['Addiction','Alcohol and Drug Foundation','Alcohol and other drug information','https://adf.org.au/'],['Addiction','Gambling Help Online','Gambling support and information','https://www.gamblinghelponline.org.au/'],['Community','Grief Australia','Grief and bereavement information','https://www.grief.org.au/'],['Healthcare','Medicare Mental Health','Find mental health support and services','https://www.medicarementalhealth.gov.au/'],['Helping others','R U OK?','Starting supportive conversations','https://www.ruok.org.au/']];
-const topics=[['I feel overwhelmed','Mental health'],['I don’t feel like myself','Physical health'],['My relationship is struggling','Relationships'],['Money or work is causing stress','Money & work'],['I’m struggling with alcohol or gambling','Addiction'],['I feel alone or am grieving','Community'],['I don’t know where to start','Healthcare'],['I’m worried about someone','Helping others']];
-const directories=[['gp','Healthdirect Service Finder','Find GPs and other healthcare services by location.','https://www.healthdirect.gov.au/australian-health-services'],['psych','Australian Psychological Society','Find a psychologist by location and area of practice.','https://psychology.org.au/find-a-psychologist'],['psychiatry','RANZCP','Explore the psychiatrist directory and referral information.','https://www.yourhealthinmind.org/find-a-psychiatrist'],['counselling','PACFA','Explore the register of counsellors and psychotherapists.','https://www.pacfa.org.au/']];
-const $=id=>document.getElementById(id);function tile(title,desc,url,tag){const a=document.createElement('article');a.className='tile';const t=document.createElement('div');t.className='tag';t.textContent=tag;const h=document.createElement('h3');h.textContent=title;const p=document.createElement('p');p.textContent=desc;const l=document.createElement('a');l.href=url;l.textContent='Visit website →';a.append(t,h,p,l);return a}for(const c of new Set(resources.map(r=>r[0]))){const o=document.createElement('option');o.value=o.textContent=c;$('category').append(o)}function render(){const q=$('search').value.toLowerCase().trim(),c=$('category').value;const rows=resources.filter(r=>(c==='all'||r[0]===c)&&r.slice(0,3).join(' ').toLowerCase().includes(q));$('library').replaceChildren(...rows.map(r=>tile(r[1],r[2],r[3],r[0])));$('count').textContent=rows.length?`${rows.length} resources`:'No matching resources. Try another search or topic.'}for(const [name,c] of topics){const b=document.createElement('button');b.className='button';b.textContent=name;b.onclick=()=>{$('category').value=c;$('search').value='';render();location.hash='resources';$('category').focus()};$('topics').append(b)}function renderDirectory(){const p=$('profession').value;$('directory').replaceChildren(...directories.filter(r=>p==='all'||r[0]===p).map(r=>tile(r[1],r[2],r[3],'External directory')))}$('search').addEventListener('input',render);$('category').addEventListener('change',render);$('profession').addEventListener('change',renderDirectory);render();renderDirectory();</script></body></html>
+
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="OnePlace AU brings men's health, wellbeing, information and support together in one place.">
+<title>OnePlace AU — Find your way forward</title>
+
+<style>
+:root {
+  --forest: #192c29;
+  --sage: #b8cba5;
+  --cream: #f6f4eb;
+  --green: #315e49;
+  --light: #dce6d2;
+  --white: #ffffff;
+  --text: #20332e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font: 17px/1.65 system-ui, -apple-system, sans-serif;
+}
+
+header, footer {
+  background: var(--forest);
+  color: white;
+  padding: 20px 6vw;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+nav a, footer a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--sage);
+}
+
+.brand {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin-right: auto;
+}
+
+.brand b {
+  color: var(--sage);
+}
+
+.urgent {
+  border: 1px solid var(--sage);
+  border-radius: 30px;
+  padding: 8px 16px;
+}
+
+.notice {
+  padding: 10px 6vw;
+  background: #e9e3d4;
+  font-size: 13px;
+}
+
+.hero {
+  background: var(--forest);
+  color: white;
+  padding: 75px 6vw;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero:after {
+  content: '';
+  position: absolute;
+  right: -120px;
+  top: -100px;
+  width: 450px;
+  height: 450px;
+  border: 65px solid #30483e;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  font-size: clamp(40px, 6vw, 78px);
+  line-height: 1.05;
+  letter-spacing: -.05em;
+  max-width: 850px;
+  margin: 18px 0;
+}
+
+h2 {
+  font-size: clamp(26px, 4vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
+
+h3 {
+  line-height: 1.25;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 5vw;
+}
+
+section {
+  margin: 35px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(min(100%, 260px), 1fr)
+  );
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #dce1d5;
+  border-radius: 20px;
+  padding: 25px;
+  color: inherit;
+  text-decoration: none;
+  display: block;
+  transition: transform .2s, border-color .2s;
+}
+
+.card:hover {
+  border-color: #68876b;
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  margin: 8px 0;
+}
+
+.card p {
+  margin: 8px 0;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: .15em;
+  font-weight: 750;
+  color: #58745c;
+}
+
+.hero .eyebrow {
+  color: var(--sage);
+}
+
+.panel {
+  background: var(--light);
+  padding: 30px;
+  border-radius: 24px;
+}
+
+button, .btn {
+  background: #203b31;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover, .btn:hover {
+  opacity: .88;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #a0b09d;
+  border-radius: 10px;
+  font: inherit;
+  background: white;
+  color: var(--text);
+  margin: 6px 0 14px;
+}
+
+.hero input {
+  max-width: 600px;
+}
+
+.hero button {
+  background: var(--sage);
+  color: var(--forest);
+}
+
+a {
+  color: var(--green);
+}
+
+small {
+  display: block;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: 3px solid #c88b39;
+  outline-offset: 3px;
+}
+
+footer {
+  margin-top: 35px;
+}
+
+footer p {
+  max-width: 850px;
+}
+
+@media(max-width: 600px) {
+  nav {
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .brand {
+    width: 100%;
+  }
+
+  .hero {
+    padding: 45px 6vw;
+  }
+
+  .hero button {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .panel {
+    padding: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav aria-label="Main navigation">
+  <a class="brand" href="#home">oneplace<b>.</b></a>
+  <a href="#explore">Explore</a>
+  <a href="#support">Find support</a>
+  <a href="#professionals">Professionals</a>
+  <a href="#resources">Resources</a>
+  <a href="#community">Community</a>
+  <a href="#about">About</a>
+  <a class="urgent" href="#urgent">Urgent help</a>
+</nav>
+</header>
+
+<div class="notice">
+Development preview — Resources awaiting final verification and clinical review. OnePlace is not a clinical service.
+</div>
+
+<div id="app"></div>
+
+<noscript>
+<main>
+  <h1>OnePlace AU</h1>
+  <p>Please enable JavaScript to explore the resource directory.</p>
+  <p>Immediate danger: <a href="tel:000">000</a></p>
+  <p>Lifeline: <a href="tel:131114">13 11 14</a></p>
+  <p><a href="https://mensline.org.au/">MensLine Australia</a></p>
+  <p><a href="https://www.healthdirect.gov.au/">Healthdirect</a></p>
+</main>
+</noscript>
+
+<footer>
+  <h3>oneplace.</h3>
+  <p>Information. Connection. Direction.</p>
+  <p>A space for men. Every stage of life.</p>
+  <p>
+    <a href="#about">About us</a> ·
+    <a href="#privacy">Privacy</a> ·
+    <a href="#urgent">Urgent help</a>
+  </p>
+  <p>
+    Immediate danger:
+    <a href="tel:000">000</a> ·
+    Lifeline:
+    <a href="tel:131114">13 11 14</a>
+  </p>
+  <small>
+    No account needed. OnePlace does not diagnose or treat health conditions.
+  </small>
+  <small>© OnePlace AU</small>
+</footer>
+
+<script>
+
+const resources = [
+
+  ["Beyond Blue", "Mental health",
+   "Anxiety, depression, stress and counselling.",
+   "https://www.beyondblue.org.au/"],
+
+  ["Black Dog Institute", "Mental health",
+   "Research, depression and wellbeing tools.",
+   "https://www.blackdoginstitute.org.au/"],
+
+  ["THIS WAY UP", "Mental health",
+   "Online mental health courses. Fees may apply.",
+   "https://thiswayup.org.au/"],
+
+  ["MensLine Australia", "Relationships",
+   "Counselling for men, family and separation.",
+   "https://mensline.org.au/"],
+
+  ["Relationships Australia", "Relationships",
+   "Family and relationship services.",
+   "https://www.relationships.org.au/"],
+
+  ["Healthdirect", "Physical health",
+   "Symptoms, sleep, fatigue and health information.",
+   "https://www.healthdirect.gov.au/"],
+
+  ["Movember", "Physical health",
+   "Men's health and wellbeing.",
+   "https://au.movember.com/"],
+
+  ["Sleep Health Foundation", "Physical health",
+   "Information about sleep and sleep health.",
+   "https://www.sleephealthfoundation.org.au/"],
+
+  ["National Debt Helpline", "Work and money",
+   "Free financial counselling and debt support.",
+   "https://ndh.org.au/"],
+
+  ["Gambling Help Online", "Work and money",
+   "Information and support for gambling concerns.",
+   "https://www.gamblinghelponline.org.au/"],
+
+  ["Australian Men's Shed Association", "Connection",
+   "Find a local shed and meet other people.",
+   "https://mensshed.org/"],
+
+  ["Grief Australia", "Connection",
+   "Bereavement and grief support.",
+   "https://www.grief.org.au/"],
+
+  ["R U OK?", "Supporting others",
+   "How to start a meaningful conversation.",
+   "https://www.ruok.org.au/"],
+
+  ["Medicare Mental Health", "Professional help",
+   "Navigate Australian mental health services.",
+   "https://www.medicarementalhealth.gov.au/"],
+
+  ["Healthdirect Service Finder", "Professional help",
+   "Find local healthcare services.",
+   "https://www.healthdirect.gov.au/australian-health-services"],
+
+  ["Australian Psychological Society", "Professional help",
+   "Find a psychologist.",
+   "https://psychology.org.au/find-a-psychologist"],
+
+  ["Ahpra", "Professional help",
+   "Check registered health practitioners.",
+   "https://www.ahpra.gov.au/"],
+
+  ["Think Mental Health WA", "Mental health",
+   "Western Australian mental health support pathways.",
+   "https://www.thinkmentalhealthwa.com.au/"],
+
+  ["Lifeline", "Urgent help",
+   "Crisis support: 13 11 14.",
+   "https://www.lifeline.org.au/"],
+
+  ["Suicide Call Back Service", "Urgent help",
+   "Counselling: 1300 659 467.",
+   "https://www.suicidecallbackservice.org.au/"]
+
+];
+
+const topics = [
+
+  [
+    "Mental health",
+    "When your head feels full.",
+    "Anxiety, low mood, stress and burnout.",
+    "If worry or low mood is affecting daily life, a GP can help you explore options. Note changes in sleep, appetite, concentration and everyday functioning. You can also explore trusted information or speak to a counselling service.",
+    ["Anxiety", "Depression", "Stress", "Burnout", "Trauma", "ADHD"]
+  ],
+
+  [
+    "Physical health",
+    "When you don't feel like yourself.",
+    "Sleep, fatigue, pain and wellbeing.",
+    "Changes in energy and sleep can have many causes. Discuss persistent symptoms with a GP and bring a list of medications and symptoms. Physical and mental health often interact.",
+    ["Sleep", "Fatigue", "Chronic pain", "Exercise", "Nutrition", "Men's health"]
+  ],
+
+  [
+    "Relationships",
+    "When things change at home.",
+    "Separation, fatherhood and communication.",
+    "You can seek individual counselling even if a partner does not want to attend. Family services can help you explore communication and separation support.",
+    ["Separation", "Fatherhood", "Family", "Communication", "Relationships"]
+  ],
+
+  [
+    "Work and money",
+    "When the pressure builds.",
+    "Debt, employment and burnout.",
+    "Financial counselling can help you understand debt options. Consider discussing the emotional impact of work pressure with a GP or counsellor.",
+    ["Debt", "Employment", "Gambling", "Work stress", "Financial pressure"]
+  ],
+
+  [
+    "Connection",
+    "When life feels disconnected.",
+    "Loneliness, grief and purpose.",
+    "A regular activity, a conversation with a friend or a community group can be a starting point. Grief support and counselling are also options.",
+    ["Loneliness", "Grief", "Friendship", "Confidence", "Purpose"]
+  ],
+
+  [
+    "Supporting others",
+    "When you're worried about a mate.",
+    "Starting conversations and finding help.",
+    "Choose a private moment, explain what you have noticed, ask how they are going and listen. Offer practical help finding support. If there is immediate danger, call 000.",
+    ["Supporting a mate", "Family support", "Listening", "Finding help"]
+  ]
+
+];
+
+const app = document.getElementById("app");
+
+let query = "";
+
+function cards(items) {
+  return items.map(r => `
+    <article class="card">
+      <span class="eyebrow">${r[1]}</span>
+      <h3>${r[0]}</h3>
+      <p>${r[2]}</p>
+      <a href="${r[3]}">Visit official website ↗</a>
+    </article>
+  `).join("");
+}
+
+function grid(items) {
+  return `<div class="grid">${cards(items)}</div>`;
+}
+
+function topicCards() {
+  return topics.map((t, i) => `
+    <a class="card" href="#topic-${i}">
+      <span class="eyebrow">0${i + 1} / EXPLORE</span>
+      <h3>${t[0]}</h3>
+      <p>${t[2]}</p>
+      <strong>Explore topic →</strong>
+    </a>
+  `).join("");
+}
+
+function render() {
+
+  const page = location.hash.slice(1) || "home";
+  let html = "";
+
+  // HOMEPAGE
+
+  if (page === "home") {
+
+    html = `
+      <div class="hero">
+        <span class="eyebrow">
+          A SPACE FOR MEN · EVERY STAGE OF LIFE
+        </span>
+
+        <h1>
+          Life gets complicated.<br>
+          Finding support shouldn't.
+        </h1>
+
+        <p>
+          Find information, people and practical support
+          that makes sense for you.
+        </p>
+
+        <form id="searchform">
+          <label for="search">What are you looking for?</label>
+          <br>
+          <input id="search"
+            placeholder="Anxiety, sleep, relationships...">
+          <button type="submit">Search</button>
+        </form>
+
+        <small>Free to explore · No account needed</small>
+      </div>
+
+      <main>
+
+        <section>
+          <span class="eyebrow">START WHERE YOU ARE</span>
+          <h2>What's on your mind?</h2>
+          <p>Start wherever feels right for you.</p>
+          <div class="grid">${topicCards()}</div>
+        </section>
+
+        <section class="panel">
+          <span class="eyebrow">NOT SURE WHERE TO START?</span>
+          <h2>Find your next step.</h2>
+          <p>
+            Explore options based on what you're dealing
+            with and the kind of help you're looking for.
+          </p>
+          <a class="btn" href="#support">
+            Find my next step →
+          </a>
+        </section>
+
+        <section>
+          <h2>Real people. Real support.</h2>
+
+          <div class="grid">
+
+            <a class="card" href="#professionals">
+              <h3>Find a professional</h3>
+              <p>Understand who can help and where to find them.</p>
+            </a>
+
+            <a class="card" href="#resources">
+              <h3>Resource library</h3>
+              <p>Browse ${resources.length} Australian resources.</p>
+            </a>
+
+            <a class="card" href="#community">
+              <h3>Find connection</h3>
+              <p>Community groups, activities and peer support.</p>
+            </a>
+
+          </div>
+        </section>
+
+        <section>
+          <h2>Life doesn't come with a manual.</h2>
+
+          <div class="grid">
+
+            <a class="card" href="#topic-0">
+              <span class="eyebrow">MENTAL WELLBEING</span>
+              <h3>When everything feels like too much.</h3>
+              <p>Explore practical starting points for stress and low mood.</p>
+            </a>
+
+            <a class="card" href="#topic-4">
+              <span class="eyebrow">CONNECTION</span>
+              <h3>Making connections as an adult.</h3>
+              <p>Explore opportunities to meet people and build connections.</p>
+            </a>
+
+            <a class="card" href="#topic-5">
+              <span class="eyebrow">SUPPORTING OTHERS</span>
+              <h3>Worried about a mate?</h3>
+              <p>Find ways to start a conversation and offer support.</p>
+            </a>
+
+          </div>
+        </section>
+
+      </main>
+    `;
+
+  // EXPLORE
+
+  } else if (page === "explore") {
+
+    html = `
+      <main>
+        <span class="eyebrow">EVERYDAY LIFE</span>
+        <h1>What's on your mind?</h1>
+        <p>Start with what you're experiencing, not a diagnosis.</p>
+        <div class="grid">${topicCards()}</div>
+      </main>
+    `;
+
+  // INDIVIDUAL TOPIC PAGES
+
+  } else if (
+    page.startsWith("topic-") &&
+    topics[Number(page.slice(6))]
+  ) {
+
+    const t = topics[Number(page.slice(6))];
+
+    html = `
+      <main>
+        <a href="#explore">← All topics</a>
+
+        <p class="eyebrow">${t[0]}</p>
+        <h1>${t[1]}</h1>
+        <p>${t[2]}</p>
+
+        <section class="panel">
+          <h2>A place to start</h2>
+          <p>${t[3]}</p>
+          <a class="btn" href="#support">
+            Explore my next step
+          </a>
+        </section>
+
+        <section>
+          <h2>Things you might be experiencing</h2>
+          <div class="grid">
+            ${t[4].map(s => `
+              <div class="card">
+                <h3>${s}</h3>
+                <a href="#resources">Explore resources →</a>
+              </div>
+            `).join("")}
+          </div>
+        </section>
+
+        <section>
+          <h2>Useful resources</h2>
+          ${grid(resources.filter(r => r[1] === t[0]))}
+        </section>
+      </main>
+    `;
+
+  // RESOURCE LIBRARY
+
+  } else if (page === "resources") {
+
+    html = `
+      <main>
+        <span class="eyebrow">RESOURCE LIBRARY</span>
+        <h1>Good information. In one place.</h1>
+
+        <p>
+          Explore Australian organisations, information
+          and support services.
+        </p>
+
+        <label for="q">Search resources</label>
+        <input id="q" placeholder="Try sleep, debt, counselling">
+
+        <label for="cat">Filter by topic</label>
+        <select id="cat">
+          <option value="">All topics</option>
+          ${[...new Set(resources.map(r => r[1]))]
+            .map(x => `<option>${x}</option>`).join("")}
+        </select>
+
+        <p id="count" aria-live="polite"></p>
+        <div id="results" class="grid"></div>
+      </main>
+    `;
+
+  // GUIDED SUPPORT FINDER
+
+  } else if (page === "support") {
+
+    html = `
+      <main>
+        <span class="eyebrow">FIND MY NEXT STEP</span>
+        <h1>Find your next step.</h1>
+
+        <p>
+          You don't need to know exactly what's wrong
+          to explore support.
+        </p>
+
+        <div class="panel">
+
+          <label for="topic">What's bringing you here?</label>
+          <select id="topic">
+            ${topics.map(t =>
+              `<option>${t[0]}</option>`
+            ).join("")}
+          </select>
+
+          <label for="kind">What would be useful?</label>
+          <select id="kind">
+            <option>Information</option>
+            <option>Professional help</option>
+            <option>Someone to talk to</option>
+          </select>
+
+          <button id="go">Show my options →</button>
+
+          <div id="out" aria-live="polite"></div>
+
+        </div>
+
+        <p>
+          This is a resource finder, not a clinical
+          assessment or diagnosis.
+        </p>
+
+        <section>
+          <h2>Talk to someone</h2>
+          ${grid(resources.filter(r =>
+            ["MensLine Australia", "Beyond Blue", "Lifeline"]
+            .includes(r[0])
+          ))}
+        </section>
+
+      </main>
+    `;
+
+  // PROFESSIONAL DIRECTORY
+
+  } else if (page === "professionals") {
+
+    const professions = [
+
+      ["GP",
+       "A starting point for health assessments, physical health checks and referrals."],
+
+      ["Psychologist",
+       "Psychological assessment and therapy for emotional, behavioural and mental health concerns."],
+
+      ["Psychiatrist",
+       "A medical specialist in mental health, including medication where appropriate."],
+
+      ["Counsellor",
+       "Emotional, personal and relationship support. Check qualifications and experience."],
+
+      ["Occupational therapist",
+       "Support with everyday functioning, routines and participation."],
+
+      ["Social worker",
+       "Support navigating personal, family and social challenges."]
+
+    ];
+
+    html = `
+      <main>
+        <span class="eyebrow">PROFESSIONAL SUPPORT</span>
+        <h1>Find someone who can help.</h1>
+
+        <p>
+          Explore established directories to find a
+          professional who suits your needs.
+        </p>
+
+        ${grid(resources.filter(r =>
+          r[1] === "Professional help"
+        ))}
+
+        <section>
+          <h2>Who does what?</h2>
+
+          <div class="grid">
+            ${professions.map(r => `
+              <article class="card">
+                <h3>${r[0]}</h3>
+                <p>${r[1]}</p>
+              </article>
+            `).join("")}
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Before booking</h2>
+          <p>Things worth asking about:</p>
+          <ul>
+            <li>Qualifications and registration</li>
+            <li>Experience with your concerns</li>
+            <li>Appointment availability</li>
+            <li>Fees and Medicare rebates</li>
+            <li>Referral requirements</li>
+            <li>Telehealth options</li>
+          </ul>
+        </section>
+
+        <p>
+          Individual OnePlace clinician profiles will
+          be added following verification and permission.
+        </p>
+
+      </main>
+    `;
+
+  // COMMUNITY
+
+  } else if (page === "community") {
+
+    html = `
+      <main>
+        <span class="eyebrow">FIND YOUR PEOPLE</span>
+        <h1>Connection matters.</h1>
+
+        <p>
+          Support doesn't always have to mean sitting
+          in a consulting room. Sometimes it starts
+          with a shared interest or a conversation.
+        </p>
+
+        <div class="grid">
+
+          <article class="card">
+            <h3>Men's sheds</h3>
+            <p>
+              Meet others, learn skills and participate
+              in practical community activities.
+            </p>
+            <a href="https://mensshed.org/">
+              Find a men's shed ↗
+            </a>
+          </article>
+
+          <article class="card">
+            <h3>Walking and running groups</h3>
+            <p>
+              Meet people through regular outdoor activity,
+              at a pace that suits you.
+            </p>
+            <a href="https://www.parkrun.com.au/">
+              Explore parkrun ↗
+            </a>
+          </article>
+
+          <article class="card">
+            <h3>Volunteering</h3>
+            <p>
+              Connect with your community through
+              meaningful volunteering opportunities.
+            </p>
+            <a href="https://www.volunteeringaustralia.org/">
+              Explore volunteering ↗
+            </a>
+          </article>
+
+          <article class="card">
+            <h3>Peer support</h3>
+            <p>
+              Explore opportunities to connect with
+              people who have shared experiences.
+            </p>
+            <a href="https://www.medicarementalhealth.gov.au/">
+              Explore support services ↗
+            </a>
+          </article>
+
+        </div>
+
+        <section class="panel">
+          <h2>Building local connections</h2>
+          <p>
+            OnePlace intends to develop a directory
+            of Australian community groups, beginning
+            with Western Australia.
+          </p>
+          <p>
+            Individual groups will be listed after
+            their information has been checked.
+          </p>
+        </section>
+
+      </main>
+    `;
+
+  // URGENT SUPPORT
+
+  } else if (page === "urgent") {
+
+    const numbers = [
+      ["Lifeline", "13 11 14", "131114"],
+      ["MensLine Australia", "1300 789 978", "1300789978"],
+      ["Suicide Call Back Service", "1300 659 467", "1300659467"],
+      ["Beyond Blue", "1300 22 4636", "1300224636"]
+    ];
+
+    html = `
+      <main>
+        <h1>Support is available now.</h1>
+
+        <div class="panel">
+          <h2>Immediate danger or medical emergency</h2>
+          <p>Call emergency services on 000.</p>
+          <a class="btn" href="tel:000">Call 000</a>
+        </div>
+
+        <section class="grid">
+          ${numbers.map(r => `
+            <article class="card">
+              <h3>${r[0]}</h3>
+              <a class="btn" href="tel:${r[2]}">
+                ${r[1]}
+              </a>
+            </article>
+          `).join("")}
+        </section>
+
+        <p>
+          OnePlace is not monitored and cannot
+          respond to emergencies.
+        </p>
+      </main>
+    `;
+
+  // PRIVACY
+
+  } else if (page === "privacy") {
+
+    html = `
+      <main>
+        <h1>Your privacy.</h1>
+
+        <p>
+          You do not need to create an account or
+          provide personal health information to use
+          the OnePlace development website.
+        </p>
+
+        <h2>Search and support finder</h2>
+        <p>
+          Search terms and support finder selections
+          are processed within your browser.
+          This website does not submit those selections
+          to a OnePlace database.
+        </p>
+
+        <h2>Website hosting</h2>
+        <p>
+          GitHub Pages and other infrastructure providers
+          may process technical access information
+          as part of delivering the website.
+        </p>
+
+        <h2>External websites</h2>
+        <p>
+          External organisations operate their own
+          websites and privacy policies.
+        </p>
+
+        <h2>Development status</h2>
+        <p>
+          A final privacy policy and governance review
+          will be completed before public launch.
+        </p>
+      </main>
+    `;
+
+  // ABOUT
+
+  } else if (page === "about") {
+
+    html = `
+      <main>
+        <span class="eyebrow">ABOUT ONEPLACE</span>
+        <h1>Finding support shouldn't be complicated.</h1>
+
+        <p>
+          OnePlace AU is a developing free Australian
+          resource focused on men's health and wellbeing.
+        </p>
+
+        <section>
+          <h2>Our purpose</h2>
+          <p>
+            Bring useful information, professional
+            directories and community support together
+            in one approachable space.
+          </p>
+
+          <p>
+            Whether you're navigating mental health,
+            relationships, work, physical health or
+            simply trying to find your direction,
+            OnePlace aims to make the next step easier.
+          </p>
+        </section>
+
+        <section class="panel">
+          <h2>Get involved</h2>
+
+          <p>
+            We intend to welcome clinicians, community
+            organisations and people with lived experience
+            who want to make support easier to find.
+          </p>
+
+          <p>
+            A contact channel and verification process
+            will be established before submissions open.
+          </p>
+        </section>
+
+        <section>
+          <h2>Our approach</h2>
+
+          <div class="grid">
+
+            <article class="card">
+              <h3>Accessible</h3>
+              <p>Free to explore, with no mandatory account.</p>
+            </article>
+
+            <article class="card">
+              <h3>Independent</h3>
+              <p>No paid ranking of support providers.</p>
+            </article>
+
+            <article class="card">
+              <h3>People first</h3>
+              <p>Information organised around everyday experiences.</p>
+            </article>
+
+          </div>
+        </section>
+
+        <p>
+          OnePlace is currently in development.
+          The founder will confirm the final mission,
+          operating approach and governance before launch.
+        </p>
+
+      </main>
+    `;
+
+  } else {
+
+    html = `
+      <main>
+        <h1>Let's find your way back.</h1>
+        <p>This page could not be found.</p>
+        <a class="btn" href="#home">Return home</a>
+      </main>
+    `;
+
+  }
+
+  app.innerHTML = html;
+
+  window.scrollTo(0, 0);
+
+  // HOMEPAGE SEARCH FUNCTION
+
+  if (page === "home") {
+
+    document.getElementById("searchform").onsubmit = e => {
+      e.preventDefault();
+      query = document.getElementById("search").value;
+      location.hash = "resources";
+    };
+
+  }
+
+  // RESOURCE SEARCH AND FILTERING
+
+  if (page === "resources") {
+
+    const q = document.getElementById("q");
+    const c = document.getElementById("cat");
+
+    q.value = query;
+
+    function filter() {
+
+      const term = q.value.toLowerCase().trim();
+
+      const matches = resources.filter(r =>
+        r.join(" ").toLowerCase().includes(term) &&
+        (!c.value || r[1] === c.value)
+      );
+
+      document.getElementById("results").innerHTML =
+        cards(matches);
+
+      document.getElementById("count").textContent =
+        matches.length + " resources found" +
+        (matches.length ? "" : ". Try a broader search.");
+
+    }
+
+    q.oninput = filter;
+    c.onchange = filter;
+
+    filter();
+
+  }
+
+  // INTERACTIVE SUPPORT FINDER
+
+  if (page === "support") {
+
+    document.getElementById("go").onclick = () => {
+
+      const topic = document.getElementById("topic").value;
+      const kind = document.getElementById("kind").value;
+
+      let matches = resources.filter(r => r[1] === topic);
+
+      if (kind === "Professional help") {
+
+        matches = resources.filter(r =>
+          r[1] === "Professional help"
+        ).concat(matches);
+
+      }
+
+      if (kind === "Someone to talk to") {
+
+        matches = resources.filter(r =>
+          ["MensLine Australia", "Beyond Blue", "Lifeline"]
+          .includes(r[0])
+        ).concat(matches);
+
+      }
+
+      document.getElementById("out").innerHTML =
+        "<h2>Starting points</h2>" +
+        grid([...new Set(matches)]);
+
+    };
+
+  }
+
+}
+
+window.addEventListener("hashchange", render);
+
+render();
+
+</script>
+</body>
+</html>
